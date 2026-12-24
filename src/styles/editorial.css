@@ -1,0 +1,103 @@
+h1, h2, h3, .specimen-text, .detail-title, .finding-comparison a, .result-score strong,
+.sample-inner strong, .intro-stat strong, .research-summary strong, .wordmark-symbol {
+  font-stretch: 85%;
+}
+
+.wordmark { font-family: var(--display); font-weight: 640; letter-spacing: -.055em; }
+.wordmark-symbol { width: 36px; height: 36px; font-weight: 620; font-size: 1.32rem; border-radius: .18rem; }
+.wordmark-symbol span { color: #695329; margin-bottom: 5px; }
+.site-nav a { font-size: .92rem; }
+.button { border-radius: .22rem; }
+.page-intro { background: #eee9dd; border-color: var(--rule); }
+.page-intro h1 { font-size: clamp(2.4rem, 6.15vw, 5.75rem); font-weight: 520; line-height: 1.04; letter-spacing: -.066em; }
+.intro-stat strong { font-size: 2.55rem; line-height: 1; }
+:focus-visible { outline-color: #9a682e; }
+
+.hero-inner { grid-template-columns: minmax(0, 1.24fr) minmax(0, .86fr); gap: clamp(2rem, 5vw, 5rem); padding-block: clamp(3.25rem, 6.6vw, 6.75rem); }
+.hero-eyebrow { color: #c7b491; margin-bottom: 1.6rem; }
+.hero h1 {
+  font-size: clamp(2.9rem, 6.85vw, 6.85rem);
+  font-weight: 520;
+  font-stretch: 75%;
+  line-height: .98;
+  letter-spacing: -.066em;
+}
+.hero h1 em { font-style: normal; font-weight: inherit; color: var(--lime); }
+.hero-description { max-width: 31rem; color: #d7d0c1; }
+.hero-actions { margin-top: 1.65rem; }
+.button-ghost:hover { background: #302b21; border-color: #a89574; }
+
+.specimen-board {
+  padding: 0 clamp(1rem, 2.25vw, 1.9rem);
+  border-radius: .16rem;
+  border-color: #5a4e3a;
+  background: #1e1d18;
+  background-image: repeating-linear-gradient(90deg, transparent 0 27px, #ffffff05 27px 28px);
+}
+.specimen-heading { color: #d9c69f; padding: 1.1rem 0 .95rem; border-bottom: 1px solid #63523c; font-size: .74rem; }
+.specimen {
+  color: #f5eddd;
+  background: transparent;
+  border-radius: 0;
+  border-bottom: 1px solid #4f4433;
+  padding: clamp(.9rem, 1.75vw, 1.35rem) .28rem;
+  margin-inline: 0;
+}
+.specimen + .specimen { margin-top: 0; }
+.specimen:last-child { border-bottom: 0; }
+.specimen:focus-visible { outline-offset: -2px; }
+.specimen:hover { background: #302a20; transform: none; }
+.specimen-meta { color: #cdb68b; font-weight: 500; }
+.specimen-text, .specimen-slogan .specimen-text {
+  font-size: clamp(1.5rem, 2.74vw, 2.68rem);
+  line-height: 1.13;
+  letter-spacing: -.048em;
+  margin-top: .4rem;
+}
+.specimen-text i { color: #f0d098; font-style: normal; text-decoration-color: #9c7951; text-underline-offset: .18em; }
+.specimen-note { color: #d6c8ad; margin-top: .54rem; font-size: .86rem; }
+.specimen-arrow { color: #d2b784; }
+.sample-strip { background: #ece3cf; }
+.sample-inner strong { font-size: clamp(1.8rem, 3.4vw, 3rem); font-weight: 530; }
+.sample-inner a { text-decoration: underline; text-underline-offset: .22em; }
+
+.section-heading h2, .home-finding h2 { font-size: clamp(2.2rem, 4.65vw, 4.35rem); line-height: 1.04; letter-spacing: -.057em; }
+.section-card { border-radius: .2rem; }
+.section-card h3 { font-size: clamp(1.3rem, 2.25vw, 2.15rem); line-height: 1.09; letter-spacing: -.046em; }
+.section-card-top { margin-bottom: 1.7rem; }
+.finding-comparison a { font: 460 clamp(1.55rem, 2.85vw, 2.6rem)/1.05 var(--display); font-stretch: 85%; }
+
+.entry-card h2, .slogan-card h2 { font-size: clamp(1.95rem, 3.4vw, 3.25rem); line-height: 1.08; letter-spacing: -.045em; }
+.slogan-card h2 { font-size: clamp(1.7rem, 2.85vw, 2.8rem); }
+.detail-title h1 { font-size: clamp(3rem, 8.1vw, 7.2rem); line-height: 1.03; letter-spacing: -.062em; overflow-wrap: anywhere; }
+.slogan-stage h1 { font-size: clamp(2.25rem, 6vw, 5.65rem); line-height: 1.08; letter-spacing: -.056em; }
+.analysis-content h2, .entry-facts h2, .chart-heading h2, .research-interpretation h2, .method-grid h2, .bibliography h2,
+.annotation-panel h2 { font-size: clamp(1.65rem, 3vw, 2.85rem); line-height: 1.1; letter-spacing: -.045em; }
+.constructed-example p, .attestation blockquote { font: italic 400 clamp(1.65rem, 3vw, 2.65rem)/1.2 Ubuntu, sans-serif; }
+.challenge-welcome h2, .challenge-result h2 { font-size: clamp(2rem, 4.5vw, 3.95rem); line-height: 1.06; letter-spacing: -.05em; }
+.question-card h2 { font-size: clamp(1.65rem, 3.25vw, 3rem); line-height: 1.12; letter-spacing: -.04em; }
+.feedback-correct, .answer[data-status='correct'] { background: #edf1e6; border-color: #8d9a73; }
+.feedback-incorrect, .answer[data-status='incorrect'] { background: #f4e7e0; border-color: #af806f; }
+.answer-status { color: #456135; }
+.answer[data-status='incorrect'] .answer-status { color: #963e34; }
+
+.brand-name { display: inline-flex; align-items: center; gap: .55rem; flex-wrap: wrap; min-width: 0; }
+.brand-logo { display: block; width: auto; height: auto; max-width: 3.15rem; max-height: 1.45rem; object-fit: contain; flex: 0 0 auto; }
+.brand-logo[data-brand='velcro'] { filter: brightness(.19); }
+.detail-title .brand-logo { max-width: 5.4rem; max-height: 2.55rem; margin-inline: .3rem; }
+.stage-meta .brand-logo { max-height: 1.7rem; max-width: 3.75rem; padding: .2rem .34rem; border-radius: .15rem; background: var(--white); }
+.finding-visual { min-width: 0; display: grid; }
+.finding-visual > img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: .2rem .2rem 0 0; }
+.finding-visual .finding-comparison { border-top: 0; }
+
+@media (max-width: 820px) {
+  .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .hero h1 { font-size: clamp(2.88rem, 9.8vw, 5.5rem); }
+  .hero-eyebrow { margin-bottom: 1.15rem; }
+  .specimen-text, .specimen-slogan .specimen-text { font-size: clamp(1.65rem, 4.8vw, 2.6rem); }
+}
+@media (max-width: 420px) {
+  .hero h1 { font-size: clamp(2.35rem, 12.25vw, 3.03rem); }
+  .hero-actions .button { font-size: .875rem; padding-inline: .8rem; }
+  .section-card-top { margin-bottom: .85rem; }
+}
